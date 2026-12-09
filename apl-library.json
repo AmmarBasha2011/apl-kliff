@@ -1,20 +1,20 @@
 {
-  "name": "kliff",
-  "package": "kliff",
-  "version": "1.0.0",
-  "title": "مكتبة kliff — مكتبة kliff للغة APL للغة APL",
-  "description": "مكتبة kliff للغة APL. كلمات عربية للغة APL تلف حزمة kliff.",
-  "entry": "kliff_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "kliff"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "kliff"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-kliff"
+ "name": "kliff",
+ "package": "kliff",
+ "version": "1.0.0",
+ "title": "مكتبة kliff للغة APL",
+ "description": "مكتبة kliff للغة APL. كلمات عربية للغة APL تلف حزمة kliff.",
+ "entry": "kliff_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "kliff"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "kliff"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-kliff"
 }
